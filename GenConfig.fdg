@@ -32,7 +32,7 @@
     "Backend": {
       "AspNet": false,
       "AspNetCore": true,
-      "Java": true
+      "Java": false
     },
     "Docker": {
       "Dockerfile": true,
